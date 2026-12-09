@@ -25,8 +25,7 @@
     ? article.content.map(item => String(item).trim()).filter(Boolean)
     : String(article.content || "").split(/\n\s*\n/).map(item => item.trim()).filter(Boolean);
   const articleMetaText = article => isPublishedArticle(article)
-    ? [article.label || "Artikel", article.author || "Redaksi SELA"].filter(Boolean).join(" · ")
-    : "Konsep konten · Belum dipublikasikan";
+       : [article.label || "Artikel", article.author || "Redaksi SELA"].filter(Boolean).join(" · ");
   const imageHTML = (src, alt, className = "") =>
     `<img class="${className}" src="${escapeHTML(src)}" alt="${escapeHTML(alt)}" loading="lazy" referrerpolicy="no-referrer">`;
 
@@ -43,7 +42,6 @@
       <article class="article-card ${extraClass}">
         <a class="article-image" href="#/artikel/${encodeURIComponent(article.slug)}" aria-label="Buka ${escapeHTML(article.title)}">
           ${imageHTML(article.image, published ? `Foto ilustrasi: ${article.title}` : `Foto ilustrasi untuk ide editorial: ${article.title}`)}
-          ${published ? "" : `<span class="image-draft-mark">Ide editorial</span>`}
         </a>
         <div class="article-copy">
           <span class="category-label">${escapeHTML(categoryName(article.category))}</span>
@@ -65,7 +63,7 @@
           <span class="category-label">${escapeHTML(categoryName(article.category))}</span>
           <h3><a href="#/artikel/${encodeURIComponent(article.slug)}">${escapeHTML(article.title)}</a></h3>
           <p>${escapeHTML(article.excerpt)}</p>
-          <div class="draft-meta">${escapeHTML(published ? (article.label || "Artikel SELA") : "Ide editorial")}</div>
+          <div class="draft-meta">${escapeHTML(article.label || "Artikel SELA")}</div>
         </div>
       </article>`;
   }
@@ -80,12 +78,10 @@
   }
 
   function renderHome() {
-    const featured = DATA.articles.find(article => article.slug === "awalnya-cuma-kuliah-di-jogja");
-    const editorMain = DATA.articles.find(article => article.slug === "kenapa-banyak-orang-datang-ke-jogja");
-    const editorSide = [
-      DATA.articles.find(article => article.slug === "tempat-jogja-yang-mungkin-belum-kamu-tahu"),
-      DATA.articles.find(article => article.slug === "hidup-anak-kos-di-jogja")
-    ];
+        const publishedArticles = DATA.articles.filter(isPublishedArticle);
+    const featured = publishedArticles[0] || DATA.articles[0];
+    const editorMain = publishedArticles[1] || featured;
+    const editorSide = publishedArticles.slice(2, 4);
     const report = DATA.articles.find(article => article.reportBrief);
     const latest = DATA.articles.filter(article => !article.featured).slice(0, 6);
 
@@ -120,13 +116,12 @@
             <article class="article-card editor-feature">
               <a class="article-image" href="#/artikel/${editorMain.slug}">
                 ${imageHTML(editorMain.image, `Foto ilustrasi: ${editorMain.title}`)}
-                <span class="image-draft-mark">Ide editorial</span>
               </a>
               <div class="article-copy">
                 <span class="category-label">${categoryName(editorMain.category)}</span>
                 <h3><a href="#/artikel/${editorMain.slug}">${escapeHTML(editorMain.title)}</a></h3>
                 <p>${escapeHTML(editorMain.excerpt)}</p>
-                <div class="draft-meta">Konsep konten · Belum dipublikasikan</div>
+                <div class="draft-meta">${escapeHTML(editorMain.label || "Artikel SELA")}</div>
               </div>
             </article>
             <div class="editor-side-list">${editorSide.map(editorSideCard).join("")}</div>
@@ -271,10 +266,7 @@
           <p>Halaman ini menampilkan rancangan topik berdasarkan perencanaan konten SELA. Naskah jurnalistik, data lapangan, kutipan narasumber, dan dokumentasi asli belum dimasukkan.</p>`;
 
       bodyHTML = `
-        <div class="draft-notice">
-          <div aria-hidden="true">✳</div>
-          <div><strong>Pratinjau ide editorial</strong><p>Ini adalah konsep konten, bukan artikel jurnalistik yang sudah diterbitkan. Isi dan fakta lapangan perlu dilengkapi oleh redaksi SELA.</p></div>
-        </div>
+      
         <p>${escapeHTML(article.excerpt)}</p>
         ${specialBrief}`;
     }
