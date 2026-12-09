@@ -155,7 +155,7 @@ window.SELA_DATA = {
       author: "Redaksi SELA",
       title: "Di Balik Foto KKN, Adakah Perubahan yang Benar-Benar Tinggal?",
       excerpt: "Ketika mahasiswa pulang, apa yang masih tersisa di masyarakat?",
-      image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85",
+      image: "https://mmc.tirto.id/image/2017/08/02/semangat-kkn-mahasiswa-aceh--antarafoto_ratio-16x9.JPG",
       content: [
         "Foto kegiatan, program kerja, dan laporan akhir sering menjadi bagian yang mudah dikenang dari pelaksanaan Kuliah Kerja Nyata (KKN). Semua itu penting sebagai dokumentasi dan pertanggungjawaban. Namun, pengabdian masyarakat seharusnya tidak berhenti pada apa yang terlihat selama mahasiswa berada di lokasi. Pertanyaan yang lebih penting adalah: setelah mahasiswa pulang, adakah perubahan yang benar-benar tinggal?",
         "Pada 6 November 2026, Pemerintah Kota Yogyakarta melepas 830 mahasiswa dari lima perguruan tinggi untuk menjalankan KKN periode keempat di 12 kelurahan. Program mereka diarahkan pada sejumlah tema, antara lain pengelolaan sampah berbasis kelurahan, pengembangan ruang terbuka hijau, pendampingan wirausaha, penguatan Jam Belajar Masyarakat, dan pengembangan Kampung Inggris. Pemerintah berharap mahasiswa tidak sekadar membawa program, tetapi mendengarkan kebutuhan masyarakat dan meninggalkan manfaat yang dapat diteruskan.",
