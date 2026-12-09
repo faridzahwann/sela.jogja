@@ -24,8 +24,7 @@
   const getArticleParagraphs = article => Array.isArray(article.content)
     ? article.content.map(item => String(item).trim()).filter(Boolean)
     : String(article.content || "").split(/\n\s*\n/).map(item => item.trim()).filter(Boolean);
-  const articleMetaText = article => isPublishedArticle(article)
-    ? : [article.label || "Artikel", article.author || "Redaksi SELA"].filter(Boolean).join(" · ");
+    const articleMetaText = article => [article.label || "Artikel", article.author || "Redaksi SELA"].filter(Boolean).join(" · ");
   const imageHTML = (src, alt, className = "") =>
     `<img class="${className}" src="${escapeHTML(src)}" alt="${escapeHTML(alt)}" loading="lazy" referrerpolicy="no-referrer">`;
 
