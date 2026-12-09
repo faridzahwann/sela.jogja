@@ -81,7 +81,8 @@
         const publishedArticles = DATA.articles.filter(isPublishedArticle);
     const featured = publishedArticles[0] || DATA.articles[0];
     const editorMain = publishedArticles[1] || featured;
-    const editorSide = publishedArticles.slice(2, 4);
+    const editorSide = publishedArticles.slice(2, 4)
+      ;
     const report = DATA.articles.find(article => article.reportBrief);
     const latest = DATA.articles.filter(article => !article.featured).slice(0, 6);
 
