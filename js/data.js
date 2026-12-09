@@ -155,7 +155,7 @@ window.SELA_DATA = {
       author: "Redaksi SELA",
       title: "Di Balik Foto KKN, Adakah Perubahan yang Benar-Benar Tinggal?",
       excerpt: "Ketika mahasiswa pulang, apa yang masih tersisa di masyarakat?",
-      image: "https://mmc.tirto.id/image/2017/08/02/semangat-kkn-mahasiswa-aceh--antarafoto_ratio-16x9.JPG",
+      image: "https://tatkala.co/wp-content/uploads/2019/05/hidayat.-KKN.jpg",
       content: [
         "Foto kegiatan, program kerja, dan laporan akhir sering menjadi bagian yang mudah dikenang dari pelaksanaan Kuliah Kerja Nyata (KKN). Semua itu penting sebagai dokumentasi dan pertanggungjawaban. Namun, pengabdian masyarakat seharusnya tidak berhenti pada apa yang terlihat selama mahasiswa berada di lokasi. Pertanyaan yang lebih penting adalah: setelah mahasiswa pulang, adakah perubahan yang benar-benar tinggal?",
         "Pada 6 November 2026, Pemerintah Kota Yogyakarta melepas 830 mahasiswa dari lima perguruan tinggi untuk menjalankan KKN periode keempat di 12 kelurahan. Program mereka diarahkan pada sejumlah tema, antara lain pengelolaan sampah berbasis kelurahan, pengembangan ruang terbuka hijau, pendampingan wirausaha, penguatan Jam Belajar Masyarakat, dan pengembangan Kampung Inggris. Pemerintah berharap mahasiswa tidak sekadar membawa program, tetapi mendengarkan kebutuhan masyarakat dan meninggalkan manfaat yang dapat diteruskan.",
@@ -177,7 +177,7 @@ window.SELA_DATA = {
       author: "Redaksi SELA",
       title: "Gen Z Diminta Menjadi Pengusaha, Tapi Siapa yang Membicarakan Sulitnya Memulai?",
       excerpt: "Di balik dorongan untuk mandiri dan menciptakan lapangan kerja, ada proses yang tidak selalu terlihat.",
-      image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=85",
+      image: "https://cdn-jjmn.jawapos.com/images/7/2026/04/09/talkshow-wirausahasejumlah-pengusaha-muda-berbagi-pengalaman-dalam-talkshow-entrepreneur-pada-aksi-inovasi-tanbu-2026-di-simpang-empat-kamis-242026foto-pemkab-tanah-bumbu-Uaud1.webp",
       content: [
         "Menjadi pengusaha muda terdengar menarik: punya produk sendiri, menentukan arah usaha, dan mungkin membuka lapangan kerja bagi orang lain. Di tengah dorongan agar generasi muda lebih kreatif dan mandiri, kewirausahaan sering diposisikan sebagai salah satu jalan untuk membangun masa depan. Namun, sebelum sampai pada cerita keberhasilan, ada pertanyaan yang layak dibicarakan: seberapa sering kita memberi ruang pada kesulitan saat seseorang baru memulai?",
         "Pada 20–21 November 2026, Pemerintah Kota Yogyakarta menggelar Festival Gen Z dan Scoutpreneur Fest di Teras Malioboro 1. Kegiatan tersebut menghadirkan bazar produk UMKM, lomba kreativitas, serta ruang pengembangan potensi bisnis bagi anggota Saka Wirausaha. Pemerintah mendorong anak muda tidak hanya dipersiapkan sebagai tenaga kerja, tetapi juga menjadi pencipta lapangan kerja yang adaptif, inovatif, dan berkarakter.",
@@ -200,7 +200,7 @@ window.SELA_DATA = {
       author: "Redaksi SELA",
       title: "Lifestyle Downgrade: Ketika Menikmati Hidup di Jogja Harus Dihitung Lagi",
       excerpt: "Di tengah tekanan ekonomi, anak muda mulai menyesuaikan gaya hidupnya. Namun, ketika pengeluaran terus dikurangi, masihkah ada ruang untuk menikmati kehidupan di kota tempat mereka belajar dan bekerja?",
-      image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85",
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX7Ue2KDXrTszoU3HCjC0u2jYnJH9WIvE2oCLD5jDqeNIIcMT3ybjkKOZL&s=10",
       content: [
         "Jogja sering kali dikenal sebagai kota yang menawarkan banyak pilihan untuk menikmati kehidupan dengan cara sederhana. Mulai dari mencari makanan di angkringan, menghabiskan waktu bersama teman, hingga menikmati berbagai tempat yang menjadi bagian dari keseharian anak muda. Namun, di balik berbagai pilihan tersebut, ada hal yang tidak selalu terlihat: kemampuan setiap orang untuk menikmati kehidupan tidak selalu sama.",
         "Bagi sebagian anak muda, pengeluaran untuk makan, transportasi, tempat tinggal, hingga kebutuhan pribadi harus dipertimbangkan dengan cermat. Keinginan untuk mencoba sesuatu yang baru atau sekadar menikmati waktu luang terkadang harus menunggu sampai kebutuhan lain terpenuhi. Dalam kondisi seperti ini, menyesuaikan gaya hidup menjadi bagian dari cara menjalani kehidupan sehari-hari.",
@@ -230,7 +230,7 @@ window.SELA_DATA = {
       author: "Redaksi SELA",
       title: "Berbeda Klub, Satu Yogyakarta: Sepak Bola sebagai Identitas Masyarakat",
       excerpt: "Di Yogyakarta, sepak bola lebih dari sekadar pertandingan—ia menjadi bagian dari identitas, kebanggaan, dan ikatan sosial masyarakatnya.",
-      image: "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=85",
+      image: "https://static.promediateknologi.id/crop/158x113:1182x816/750x500/photo/p1/284/2025/02/27/mataram-is-love-1510838322.jpg",
       content: [
         "Bagi sebagian orang, sepak bola mungkin hanya sebatas olahraga yang dimainkan oleh dua tim untuk memperebutkan kemenangan. Namun, jika melihat lebih dekat kehidupan masyarakat Yogyakarta, sepak bola memiliki makna yang lebih luas dari sekadar pertandingan di lapangan. Sepak bola telah menjadi bagian dari identitas, kebanggaan, bahkan cara seseorang menunjukkan dari mana dirinya berasal. Tidak berlebihan rasanya jika mengatakan bahwa setiap orang di Yogyakarta setidaknya memiliki kedekatan atau identitas dengan klub sepak bola tertentu.",
         "Kita bisa melihat bagaimana masyarakat Yogyakarta memiliki keterikatan dengan klub kebanggaannya masing-masing. Ada PSIM Yogyakarta yang begitu lekat dengan identitas Kota Yogyakarta, PSS Sleman yang menjadi kebanggaan masyarakat Sleman, hingga Persiba Bantul yang memiliki tempat tersendiri bagi masyarakat Bantul. Klub-klub tersebut bukan hanya membawa nama sebuah daerah, tetapi juga menjadi simbol yang mewakili kebanggaan masyarakat di dalamnya.",
