@@ -61,6 +61,31 @@ window.SELA_DATA = {
   ],
   articles: [
      {
+  slug: "kandang-menjangan-bukan-kandang-biasa",
+  category: "lokal", // "cerita", "lokal", "suara", atau "report"
+  label: "Artikel Opini",
+  author: "Raffel Septyan",
+  title: "Kandang Menjangan: Bukan Kandang Biasa",
+  excerpt: "Pernah melewati bangunan kotak besar di kawasan Krapyak, Bantul? Kalau pernah, mungkin kamu mengiranya hanya bangunan tua yang sudah lama berdiri di pinggir jalan. Padahal, bangunan yang dikenal sebagai Panggung Krapyak ini menyimpan cerita yang jauh lebih menarik daripada bentuknya.",
+  image: "https://yogyaku.com/wp-content/uploads/2024/04/Bangunan-Kandang-Menjangan.jpg",
+  content: [
+    "Pernah melewati bangunan kotak besar di kawasan Krapyak, Bantul? Kalau pernah, mungkin kamu mengiranya hanya bangunan tua yang sudah lama berdiri di pinggir jalan. Padahal, bangunan yang dikenal sebagai Panggung Krapyak ini menyimpan cerita yang jauh lebih menarik daripada bentuknya.",
+"Orang-orang mengenalnya dengan sebutan Kandang Menjangan. Bukan tanpa alasan, tempat ini dahulu berkaitan dengan aktivitas berburu menjangan atau rusa oleh para raja Mataram. Jadi, kalau membayangkan tempat ini sebagai bangunan kosong tanpa cerita, sepertinya kamu perlu melihatnya sekali lagi.",
+"Dari tempat berburu, sampai menjadi bagian dari perjalanan filosofis Yogyakarta.",
+"Panggung Krapyak bukan sekadar bangunan peninggalan masa kerajaan. Keberadaannya menjadi bagian dari Sumbu Filosofi Yogyakarta, sebuah rangkaian tata ruang yang menghubungkan Panggung Krapyak, Keraton Yogyakarta, hingga Tugu Golong Gilig.",
+"Ketiganya bukan hanya dihubungkan oleh garis geografis, tetapi juga oleh pemaknaan tentang perjalanan kehidupan manusia.",
+"Dalam filosofi Sangkan Paraning Dumadi, Panggung Krapyak melambangkan awal kehidupan manusia, yang digambarkan melalui rahim atau tempat manusia berasal. Perjalanan kemudian berlanjut menuju Keraton sebagai simbol kehidupan manusia di dunia, hingga Tugu Golong Gilig yang menggambarkan kembalinya manusia kepada Sang Pencipta.",
+"Menariknya, gagasan tentang kehidupan manusia ini tidak hanya disampaikan melalui cerita atau tulisan, tetapi juga diwujudkan dalam tata ruang kota.",
+"Pada 2023, Sumbu Filosofi Yogyakarta mendapatkan pengakuan sebagai Warisan Dunia UNESCO. Pengakuan tersebut menjadikan rangkaian filosofi ini semakin dikenal sebagai salah satu warisan budaya yang memiliki nilai penting.",
+"Jadi, Panggung Krapyak yang mungkin selama ini hanya kamu lihat sekilas ketika melintas ternyata punya posisi dalam cerita besar tentang Yogyakarta.",
+"Kadang, yang kita anggap cuma bangunan biasa ternyata menyimpan cerita yang luar biasa.",
+"Lain kali kalau melewati Panggung Krapyak, jangan cuma lewat. Sekarang kamu sudah tahu, ada cerita tentang kerajaan, budaya, dan perjalanan hidup yang tersimpan di balik bangunannya.",
+  ],
+  sourceNotes: [
+    "Sumber fakta atau referensi (opsional)."
+  ]
+},
+     {
      slug: "di-mana-mereka-bisa-beristirahat",
      category: "report", // "cerita", "lokal", "suara", atau "report"
      label: "Indepth Reporting",
