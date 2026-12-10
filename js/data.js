@@ -93,7 +93,7 @@ window.SELA_DATA = {
   author: "Raffel Septyan",
   title: "Kandang Menjangan: Bukan Kandang Biasa",
   excerpt: "Pernah melewati bangunan kotak besar di kawasan Krapyak, Bantul? Kalau pernah, mungkin kamu mengiranya hanya bangunan tua yang sudah lama berdiri di pinggir jalan. Padahal, bangunan yang dikenal sebagai Panggung Krapyak ini menyimpan cerita yang jauh lebih menarik daripada bentuknya.",
-  image: "https://yogyaku.com/wp-content/uploads/2024/04/Bangunan-Kandang-Menjangan.jpg",
+  image: "https://upload.wikimedia.org/wikipedia/commons/d/da/Kandang_Menjangan.jpg?utm_source=id.wikipedia.org&utm_campaign=index&utm_content=original",
   content: [
     "Pernah melewati bangunan kotak besar di kawasan Krapyak, Bantul? Kalau pernah, mungkin kamu mengiranya hanya bangunan tua yang sudah lama berdiri di pinggir jalan. Padahal, bangunan yang dikenal sebagai Panggung Krapyak ini menyimpan cerita yang jauh lebih menarik daripada bentuknya.",
 "Orang-orang mengenalnya dengan sebutan Kandang Menjangan. Bukan tanpa alasan, tempat ini dahulu berkaitan dengan aktivitas berburu menjangan atau rusa oleh para raja Mataram. Jadi, kalau membayangkan tempat ini sebagai bangunan kosong tanpa cerita, sepertinya kamu perlu melihatnya sekali lagi.",
