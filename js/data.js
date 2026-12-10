@@ -61,6 +61,32 @@ window.SELA_DATA = {
   ],
   articles: [
      {
+  slug: "jogja-dari-balik-gang-cerita-kecil-yang-tak-pernah-masuk-peta-wisata",
+  category: "lokal", // "cerita", "lokal", "suara", atau "report"
+  label: "Artikel",
+  author: "Ikadian",
+  title: "Jogja dari Balik Gang: Cerita Kecil yang Tak Pernah Masuk Peta Wisata",
+  excerpt: "Di balik gang-gang kecil Yogyakarta, ada kehidupan dan cerita masyarakat yang sering luput dari perhatian. Bukan tentang tempat wisata yang ramai dikunjungi, melainkan sisi sederhana Jogja yang menyimpan banyak kisah.",
+  image: "https://asset.kompas.com/crops/M69lUKMlXE30YA1JO5D6k6FnQK8=/435x0:3369x1956/1200x800/data/photo/2022/09/22/632c204855726.jpg",
+  content: [
+    "Jogja tidak hanya menyimpan cerita di balik tempat-tempat wisata yang ramai dikunjungi. Di antara jalan utama dan bangunan yang semakin berkembang, terdapat gang-gang kecil yang menyimpan kehidupan, kebiasaan, dan kenangan masyarakat. Namun, sudahkah kita benar-benar melihat cerita yang ada di dalamnya?",
+"Selama ini, Yogyakarta sering dikenal melalui tempat-tempat populer seperti Malioboro, Tugu Jogja, dan berbagai destinasi wisata lainnya. Tempat-tempat tersebut menjadi gambaran Jogja yang banyak dikenal orang. Namun, ada sisi lain yang terkadang luput dari perhatian, yaitu kehidupan di balik gang-gang kecil perkampungan.",
+"Jika sesekali berjalan masuk ke gang permukiman, kita akan menemukan pemandangan yang berbeda. Mulai dari warga yang berbincang di depan rumah, pedagang kecil yang sudah dikenal masyarakat sekitar, hingga bangunan-bangunan lama yang menyimpan cerita tersendiri. Hal-hal tersebut mungkin terlihat sederhana, tetapi menjadi bagian dari kehidupan yang membentuk karakter sebuah lingkungan.",
+"Fenomena ini pernah diangkat dalam berita Harian Jogja berjudul “Yang Berubah dari Gang-Gang Perkampungan Jogja” pada 30 April 2025. Berita tersebut menceritakan kegiatan komunitas Gang Gangan bersama JNM Bloc dan BONS Fabriek yang mengajak anak muda menyusuri kawasan Gampingan dan Ngampilan. Melalui perjalanan tersebut, peserta diajak mengenali sejarah lingkungan, perubahan kawasan, hingga kehidupan sehari-hari masyarakat yang sering terlewatkan.",
+"Salah satu hal menarik dari kegiatan tersebut adalah bagaimana sebuah gang bisa menyimpan cerita yang terus berubah. Bahkan, kawasan yang pernah dikunjungi komunitas tersebut mengalami perubahan dalam kurun waktu dua tahun. Ada perubahan pada lingkungan bantaran sungai, ruang aktivitas warga, hingga kondisi tanaman di sekitar permukiman. Hal ini menunjukkan bahwa gang bukan sekadar ruang yang diam, melainkan bagian dari kehidupan kota yang terus berkembang.",
+"Menurut saya, hal menarik dari gang-gang di Jogja justru bukan hanya bangunan lama atau sejarah yang dimilikinya, tetapi juga cerita sederhana dari orang-orang yang tinggal di dalamnya. Sebuah warung kecil, rumah yang sudah berdiri puluhan tahun, atau kebiasaan warga berkumpul pada sore hari bisa menjadi bagian dari cerita yang tidak ditemukan ketika kita hanya mengunjungi tempat wisata.",
+"Hal serupa juga terlihat dalam liputan Mojok.co berjudul “Blusukan ala Gang-Gangan dan Celana Kolor Motif Korpri di Jemuran” yang terbit pada 4 Oktober 2022. Liputan tersebut menggambarkan pengalaman menyusuri gang-gang di sekitar Ngasem dan Tamansari. Dari perjalanan itu, penulis menemukan berbagai hal sederhana yang sebelumnya tidak pernah diperhatikan, mulai dari jemuran pakaian, bangunan lama, hingga perpustakaan milik warga.",
+"Dua liputan tersebut memperlihatkan bahwa mengenal sebuah kota tidak harus selalu melalui tempat-tempat bersejarah atau destinasi wisata. Ada banyak cerita yang bisa ditemukan melalui kehidupan sehari-hari masyarakatnya. Sayangnya, hal-hal seperti ini sering kali dianggap terlalu biasa untuk diperhatikan.",
+"Bagi mahasiswa dan pendatang yang tinggal di Jogja, gang mungkin hanya menjadi jalan menuju kampus, tempat kos, atau warung makan langganan. Kita melewatinya hampir setiap hari tanpa benar-benar mengenal lingkungan di sekitarnya. Padahal, bisa jadi ada cerita menarik yang selama ini berada sangat dekat dengan kehidupan kita.",
+"Menurut saya, sudah saatnya kita melihat Jogja tidak hanya dari apa yang terkenal, tetapi juga dari apa yang selama ini terlewatkan. Bukan berarti tempat wisata tidak penting, melainkan ada sisi kehidupan masyarakat yang juga layak untuk dikenal dan diceritakan.",
+"Pada akhirnya, tidak semua cerita menarik harus berada di tempat yang ramai dikunjungi. Ada cerita tentang perjuangan, kebersamaan, perubahan, dan kenangan yang tumbuh di balik gang-gang kecil Yogyakarta. Mungkin gang-gang tersebut tidak pernah masuk dalam peta wisata, tetapi keberadaannya menjadi bagian penting dari cerita tentang Jogja itu sendiri.",
+  ],
+  sourceNotes: [
+    "Harian Jogja, 30 April 2025. “\Yang Berubah dari Gang-Gang Perkampungan Jogja.\”",
+"Mojok.co, 4 Oktober 2022. “Blusukan ala Gang-Gangan dan Celana Kolor Motif Korpri di Jemuran.” Baca sumber asli"
+  ]
+},
+     {
   slug: "kandang-menjangan-bukan-kandang-biasa",
   category: "lokal", // "cerita", "lokal", "suara", atau "report"
   label: "Artikel Opini",
@@ -82,7 +108,7 @@ window.SELA_DATA = {
 "Lain kali kalau melewati Panggung Krapyak, jangan cuma lewat. Sekarang kamu sudah tahu, ada cerita tentang kerajaan, budaya, dan perjalanan hidup yang tersimpan di balik bangunannya.",
   ],
   sourceNotes: [
-    "Sumber fakta atau referensi (opsional)."
+    ""
   ]
 },
      {
