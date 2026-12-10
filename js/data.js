@@ -62,7 +62,7 @@ window.SELA_DATA = {
   articles: [
      {
   slug: "jogja-dari-balik-gang-cerita-kecil-yang-tak-pernah-masuk-peta-wisata",
-  category: "lokal", // "cerita", "lokal", "suara", atau "report"
+  category: "cerita", // "cerita", "lokal", "suara", atau "report"
   label: "Artikel",
   author: "Ikadian",
   title: "Jogja dari Balik Gang: Cerita Kecil yang Tak Pernah Masuk Peta Wisata",
@@ -255,6 +255,14 @@ window.SELA_DATA = {
         "Pada akhirnya, Yogyakarta memiliki sesuatu yang lebih dari sekadar label kota pelajar atau kota budaya. Keberadaan berbagai skena musik memperlihatkan bahwa kota ini menjadi ruang bagi banyak identitas untuk tumbuh dan saling bertemu. Kita mungkin memiliki selera musik yang berbeda, datang dari komunitas yang berbeda, dan menikmati pertunjukan di tempat yang berbeda. Namun, perbedaan tersebut justru menjadi bagian dari kekayaan budaya musik Yogyakarta.",
         "Menurut saya, Yogyakarta tidak harus memiliki satu identitas musik untuk bisa disebut sebagai kota musik. Justru kekuatannya terletak pada keberagaman suara yang tumbuh di dalamnya. Sebab, sebuah kota tidak hanya dikenal dari apa yang paling populer di dalamnya, tetapi juga dari bagaimana kota tersebut memberikan ruang bagi hal-hal yang berbeda untuk tetap hidup."
       ]
+    },
+     {
+      slug: "awalnya-cuma-kuliah-di-jogja",
+      category: "cerita",
+      title: "Awalnya Cuma Kuliah di Jogja, Kok Malah Susah Pulang?",
+      excerpt: "Cerita personal tentang mahasiswa dan perantau yang datang sementara, lalu menemukan ikatan dengan kehidupan di Jogja.",
+      image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85",
+      featured: true
     },
     {
       slug: "tempat-jogja-yang-mungkin-belum-kamu-tahu",
