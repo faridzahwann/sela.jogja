@@ -6,7 +6,7 @@ window.SELA_DATA = {
     name: "SELA",
     tagline: "Cerita Anak Muda Jogja!",
     description: "Ruang untuk cerita, fenomena, dan hal-hal menarik yang sering berada di sela kehidupan sehari-hari anak muda.",
-    instagramUrl: "",
+    instagramUrl: "https://www.instagram.com/sela.jogja/",
     instagramHandle: "Tambahkan username Instagram SELA",
     contactEmail: ""
   },
