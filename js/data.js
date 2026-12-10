@@ -257,14 +257,6 @@ window.SELA_DATA = {
       ]
     },
     {
-      slug: "awalnya-cuma-kuliah-di-jogja",
-      category: "cerita",
-      title: "Awalnya Cuma Kuliah di Jogja, Kok Malah Susah Pulang?",
-      excerpt: "Cerita personal tentang mahasiswa dan perantau yang datang sementara, lalu menemukan ikatan dengan kehidupan di Jogja.",
-      image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=85",
-      featured: true
-    },
-    {
       slug: "tempat-jogja-yang-mungkin-belum-kamu-tahu",
       category: "lokal",
       title: "Tempat Jogja yang Mungkin Belum Kamu Tahu",
