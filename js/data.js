@@ -18,7 +18,7 @@ window.SELA_DATA = {
       number: "01",
       description: "Cerita menarik dari orang-orang di Jogja. Pengalaman personal, perjalanan, dan sosok di balik kehidupan kota.",
       shortDescription: "Kisah personal dan cerita manusia di balik Jogja.",
-      image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1100&q=85",
+      image: "https://cdngnfi2.sgp1.cdn.digitaloceanspaces.com/gnfi/uploads/images/2023/05/1219462023-Entertaiment_Wisata-Malam-Jogja_Shutterstock.jpg",
       color: "blue"
     },
     {
@@ -28,7 +28,7 @@ window.SELA_DATA = {
       number: "02",
       description: "Mengenal Yogyakarta melalui budaya, tempat, komunitas, dan berbagai hal unik di sekitarnya.",
       shortDescription: "Budaya, tempat, komunitas, dan keunikan lokal.",
-      image: "https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1100&q=85",
+      image: "https://www.joglowisata.com/wp-content/uploads/2018/11/Tugu-Jogja.jpg",
       color: "orange"
     },
     {
@@ -38,7 +38,7 @@ window.SELA_DATA = {
       number: "03",
       description: "Ruang untuk mendengar pendapat, pengalaman, keresahan, dan perspektif anak muda.",
       shortDescription: "Pendapat dan pengalaman anak muda.",
-      image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85",
+      image: "https://suryahardhiyana.com/wp-content/uploads/2013/11/10119656314_beeaee3943_b-1024x683.jpg",
       color: "orange"
     },
     {
@@ -48,7 +48,7 @@ window.SELA_DATA = {
       number: "04",
       description: "Liputan langsung dari lapangan, dokumenter, dan cerita mendalam tentang kehidupan Yogyakarta.",
       shortDescription: "Liputan lapangan dan laporan mendalam.",
-      image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1100&q=85",
+      image: "https://magelangekspres.disway.id/upload/f2ee11f8e4bea75aa8220d315e596f8a.jpeg",
       color: "blue"
     }
   ],
